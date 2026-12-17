@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmemscope.a CMakeFiles/memscope.dir/src/memscope.c.o
+/usr/bin/ranlib libmemscope.a

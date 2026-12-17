@@ -1,0 +1,6 @@
+/home/dew/memscope/build/CMakeFiles/memscope.dir
+/home/dew/memscope/build/CMakeFiles/memscope_demo.dir
+/home/dew/memscope/build/CMakeFiles/memscope_test.dir
+/home/dew/memscope/build/CMakeFiles/test.dir
+/home/dew/memscope/build/CMakeFiles/edit_cache.dir
+/home/dew/memscope/build/CMakeFiles/rebuild_cache.dir

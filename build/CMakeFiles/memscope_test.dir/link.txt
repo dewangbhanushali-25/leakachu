@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/memscope_test.dir/tests/test_memscope.c.o -o memscope_test  libmemscope.a 
